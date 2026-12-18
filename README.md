@@ -23,7 +23,7 @@
   * **Radial Floating Dial:** Quick `REC` and `SNAP` shortcuts that automatically hide during active recording.
   * **Movable Facecam:** Draggable, 3-size front or back camera overlay baked directly into your video.
   * **9-Zone Invisible Stop Hotspot:** Tap an invisible corner, edge, or center spot to stop recording discreetly.
-  * **Quick Zoom Hotspot :** Drag and resize a custom screen region (up to 1/4 of the screen, with Stop Hotspot overlap protection) and tap it invisibly mid-recording to smoothly zoom in (`1.5x–3.0x`) for `2s–10s` or in tap-to-toggle mode with vibration feedback.
+  * **Quick Zoom Hotspot:** Drag and resize a custom screen region (up to 1/4 of the screen, with Stop Hotspot overlap protection) and tap it invisibly mid-recording to smoothly zoom in (`1.5x–3.0x`) for `2s–10s` or in tap-to-toggle mode with vibration feedback.
 * **Instant Screenshots:** Save screenshots in **JPEG**, **PNG**, or **WEBP** directly to `Pictures/RecOmni`—even mid-recording.
 
 ### 🔄 Batch Video & Audio Converter
@@ -32,7 +32,7 @@
 * **Quality-Preserving Codec Scaling:** Automatically adjusts target bitrates when converting from higher-efficiency codecs (such as `H.265` or `AV1`) to broader compatibility codecs (such as `H.264`) to prevent quality loss.
 * **Lossless Audio Passthrough:** Compatible AAC audio tracks are preserved without re-encoding whenever possible.
 * **In-App Video Picker & Recursive Folder Import:** Select clips directly in-app with original filenames preserved, or recursively import videos across nested subfolders.
-* **Selective Metadata Pass-Thru:** **Keep Metadata** (globally or per video) to choose which tags to preserve or strip (`Location`, `Creation Date`, `Device`, `OS Version`, `Software`, `Camera Recording Rate`, `Title`, `Author`, `Artist`, `Album`, `Genre`, `Year`, `Composer`, `Writer`, and `XMP & Custom Tags`).
+* **Selective Metadata Pass-Thru:** Enable **Keep Metadata** (globally or per video) to choose which tags to preserve or strip (`Location`, `Creation Date`, `Device`, `OS Version`, `Software`, `Camera Recording Rate`, `Title`, `Author`, `Artist`, `Album`, `Genre`, `Year`, `Composer`, `Writer`, and `XMP & Custom Tags`).
 
 ### 📉 Adaptive Video Compressor
 * **Smart Size Reduction:** Choose `Low`, `Medium`, `Auto`, `High`, or a `Custom` bitrate to shrink massive videos for sharing or freeing up storage.
